@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Ravi Kumar", "email": "ravi@gmail.com", "phone": "9876543210" },
+  { "id": 2, "name": "Priya Sharma", "email": "priya@gmail.com", "phone": "9123456789" },
+  { "id": 3, "name": "Arjun Reddy", "email": "arjun@gmail.com", "phone": "9654321098" },
+  { "id": 4, "name": "Sneha Patel", "email": "sneha@gmail.com", "phone": "9345678901" },
+  { "id": 5, "name": "Kiran Babu", "email": "kiran@gmail.com", "phone": "9567890123" },
+  { "id": 6, "name": "Rahul Verma", "email": "rahul@gmail.com", "phone": "9789012345" }
+]
